@@ -1,11 +1,11 @@
 # 02. Audio 
-Last updated: 2026-11-09 
+Last updated: 2026-11-30 
 
 Digital audio is defined as an audio waveform that has been created as, or converted into, digital form and encoded as a sequence of numerical samples with the purpose of converting to a continuous analogue signal reproducing sound. 
 
 Audio formats may include various levels of compression including lossy, lossless and uncompressed. 
 ## Formats 
-[02_audio.csv](./2026-11-09_csv_downloads/02_audio.csv) (CSV 1.28 KB) 
+[02_audio.csv](./2026-11-30_csv_downloads/02_audio.csv) (CSV 1.28 KB) 
 
 Original refers to the original file deposited in the repository. 
 

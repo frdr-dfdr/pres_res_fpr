@@ -5,7 +5,7 @@ Camtasia Media Asset Sync File,.xml,13. Texte (balisage),Fichier original,Comple
 Canadian Avalanche Association Markup Language,.caaml,13. Texte (balisage),Fichier original,Complet,Risque faible,---,825,Géosciences de l'environnement
 CESM Data Model Input Stream Configuration Template,xml,13. Texte (balisage),Fichier original,Complet,Risque faible,---,43,Sciences de l'atmosphère
 ESRI Auxiliary Files,.xml,13. Texte (balisage),Fichier original,Surveillance,Risque faible,---,2,Écologie (sauf les applications)
-Extensible Markup Language,.xml,13. Texte (balisage),Fichier original,Complet,Risque faible,---,"4,447","Sciences de l'atmosphère
+Extensible Markup Language,.xml,13. Texte (balisage),Fichier original,Complet,Risque faible,---,"4,413","Sciences de l'atmosphère
 Biologie cellulaire
 Écologie (sauf les applications)
 Conception technique en ingénierie
@@ -16,13 +16,13 @@ Géosciences de l'environnement
 Neurosciences, aspects biologiques et chimiques
 Neurosciences, aspects médicaux et physiologiques et de la santé
 Psychologie, aspects sociaux et comportementaux"
-FO File,.fo,13. Texte (balisage),Fichier original,Complet,Risque faible,---,2,Génétique
+FO File,.fo,13. Texte (balisage),Fichier original,Complet,Risque faible,---,762,Génétique
 Gating-ML (Gating Markup Language) XML file,.xml,13. Texte (balisage),Fichier original,Complet,Risque faible,---,1,Bioinformatique
 Geography Markup Language,.gml,13. Texte (balisage),Fichier original,Complet,Risque faible,SIG/Géospatial,5,Urbanisme et planification régionale
 GPS Exchange Format,.gpx,13. Texte (balisage),Fichier original,Complet,Risque faible,---,2,Zoologie
 Graph Exchange XML Format,.gexf,13. Texte (balisage),Fichier original,Complet,Moderate,---,65,Bibliothéconomie et études de l'information
 Graph Markup Language,.graphml,13. Texte (balisage),Fichier original,Complet,Moderate,---,67,Bibliothéconomie et études de l'information
-Hypertext Markup Language,.html,13. Texte (balisage),Fichier original,Complet,Risque faible,---,"13,442","Sciences de l'atmosphère
+Hypertext Markup Language,.html,13. Texte (balisage),Fichier original,Complet,Risque faible,---,"14,962","Sciences de l'atmosphère
 Sciences cognitives
 Curriculum, pédagogie et didactique
 Génétique
@@ -35,11 +35,11 @@ Psychologie, aspects sociaux et comportementaux"
 Keyhole Markup Language (Container),.kmz,13. Texte (balisage),Fichier original,Complet,Risque faible,---,67,"Géosciences de l'environnement
 Hydrologie
 Autres sciences de la Terre et sciences de l'environnement connexes"
-Keyhole Markup Language (XML),.kml,13. Texte (balisage),Fichier original,Complet,Risque faible,---,50,"Géosciences de l'environnement
+Keyhole Markup Language (XML),.kml,13. Texte (balisage),Fichier original,Complet,Risque faible,---,82,"Géosciences de l'environnement
 Urbanisme et planification régionale
 Zoologie"
 LaTeX (Master document),.tex,13. Texte (balisage),Fichier original,Complet,Risque faible,---,1,Hydrologie
-LaTeX (Subdocument),.tex,13. Texte (balisage),Fichier original,Complet,Risque faible,---,492,Sciences de l'atmosphère
+LaTeX (Subdocument),.tex,13. Texte (balisage),Fichier original,Complet,Risque faible,---,5,Sciences de l'atmosphère
 Markdown,.md,13. Texte (balisage),Fichier original,Complet,Risque faible,---,370,"Intelligence artificielle (IA)
 Sciences astronomiques et spatiales
 Sciences de l'atmosphère

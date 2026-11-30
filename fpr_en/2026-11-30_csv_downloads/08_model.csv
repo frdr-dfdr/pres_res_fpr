@@ -1,5 +1,5 @@
 Format,Extension,Category,Proposed Preservation Action,Preservation Level,Risk Level,Cross Listed,Total Files,Field of Research
-Batched 3D Model,.b3dm,08. Model,Original,Watch,Low,---,755,Engineering design (RDF21201)
+Batched 3D Model Format,.b3dm,08. Model,Original,Watch,Low,GIS/Geospatial,755,Engineering design (RDF21201)
 Binvox,.binvox,08. Model,Original,Basic,Moderate,---,"340,338",Visual arts and media arts (RDF60407)
 CloudCompare Entity File,.bin,08. Model,Original,Basic,Moderate,---,2,Environmental geoscience (RDF10506)
 Fledermaus Scene Description File,.fwd,08. Model,Original,Watch,High,---,256,Environmental geoscience (RDF10506)

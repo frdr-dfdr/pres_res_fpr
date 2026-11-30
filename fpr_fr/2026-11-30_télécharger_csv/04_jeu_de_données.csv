@@ -52,8 +52,9 @@ Binary Alignment Map,.bam,04. Jeu de données,Fichier original,Base,Moderate,---
 BioSemi Data Format,.bdf,04. Jeu de données,Fichier original,Base,Moderate,---,81,Sciences cognitives
 BrainVision Binary Data File,.eeg,04. Jeu de données,Fichier original,Base,Moderate,---,97,"Neurosciences, aspects biologiques et chimiques"
 Browser Extensible Data Format,.bed,04. Jeu de données,Fichier original,Complet,Moderate,---,75,Génétique
-Bruker ParaVision Scan Program Workflow File,.scanprogram,04. Jeu de données,Fichier original,Complet,Moderate,---,7,"Neurosciences, aspects médicaux et physiologiques et de la santé"
-Bruker Raw Time-Domain Data File,--,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,14,Biochimie
+Bruker NMR Serial Raw Time-Domain Data File ,--,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,4,Biochimie
+Bruker ParaVision MRI Dataset ,.PvDataset,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,3,"Neurosciences, aspects médicaux et physiologiques et de la santé"
+Bruker Raw 1D Free Induction Decay File,--,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,10,Biochimie
 C3D File Format,.c3d,04. Jeu de données,Fichier original,Surveillance,Moderate,---,"26,112","Génie médical et biomédical
 Autres sciences de la santé"
 Canadian Precipitation Analysis (CaPA) Observation File,.obs,04. Jeu de données,Fichier original,Surveillance,Risque faible,---,"5,794",Sciences de l'atmosphère
@@ -68,7 +69,7 @@ Coding Sequence File,.cds,04. Jeu de données,Fichier original,Complet,Risque é
 Cold Regions Hydrological Modelling (CRHM) ASCII File,.asc,04. Jeu de données,Fichier original,Complet,Risque faible,---,178,Hydrologie
 Cold Regions Hydrological Modelling (CRHM) Observation File,.obs,04. Jeu de données,Fichier original,Complet,Risque faible,---,484,"Sciences de l'atmosphère
 Hydrologie"
-Comma Separated Values,.csv,04. Jeu de données,Fichier original,Complet,Moderate,Texte (structuré),"5,408,148","Génie aérospatial
+Comma Separated Values,.csv,04. Jeu de données,Fichier original,Complet,Moderate,Texte (structuré),"5,411,158","Génie aérospatial
 Biotechnologies de l'agriculture
 Gestion de l'exploitation agricole et des terres
 Chimie analytique
@@ -208,7 +209,6 @@ EEGLAB STUDY Design Metadata File,.study,04. Jeu de données,Fichier original,Ba
 Neurosciences, aspects médicaux et physiologiques et de la santé"
 Electron Event Representation File,.eer,04. Jeu de données,,Surveillance,Risque élevé,---,"51,827",Biologie cellulaire
 ENVI Binary Raster Data Cube File,.dat,04. Jeu de données,,Complet,Moderate,---,82,Géomatique et observation des systèmes terrestres
-ESRI Arc/Info Binary Grid,.adf,04. Jeu de données,Fichier original,Base,Risque élevé,SIG/Géospatial,66,Hydrologie
 ESRI ArcGIS Overview File,.ovr,04. Jeu de données,Fichier original,Base,Risque élevé,---,164,"Applications écologiques
 Écologie (sauf les applications)
 Conception technique en ingénierie
@@ -232,7 +232,7 @@ FASTA,".fasta, .fas, .fa, .fna",04. Jeu de données,Fichier original,Complet,Ris
 Intelligence artificielle (IA)
 Biologie de l'évolution
 Microbiologie"
-FASTQ,".fastq, .fq",04. Jeu de données,Fichier original,Complet,Risque faible,Base de données,"7,505","Biotechnologies de l'agriculture
+FASTQ,".fastq, .fq",04. Jeu de données,Fichier original,Complet,Risque faible,Base de données,"9,387","Biotechnologies de l'agriculture
 Biologie de l'évolution
 Écologie (sauf les applications)
 Biotechnologies de l'environnement
@@ -266,6 +266,7 @@ FreeSurfer Surface/Cortical Statistics,.stats,04. Jeu de données,Fichier origin
 FreeSurfer White Surface Jacobian File,.jacobian_white,04. Jeu de données,Fichier original,Base,Moderate,---,"1,622",Intelligence artificielle (IA)
 FVCOM Output File,.oxxxxxxxxxxx,04. Jeu de données,Fichier original,Surveillance,Risque faible,---,18,Océanographie
 Gaussian Curvature File,.K,04. Jeu de données,Fichier original,Surveillance,Moderate,---,"3,244",Intelligence artificielle (IA)
+Golden Software Surfer Grid File,.grd,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,230,Géosciences de l'environnement
 Green Kenue Raster-to-Cell Format,.r2c,04. Jeu de données,Fichier original,Complet,Risque élevé,---,17,Hydrologie
 Green Kenue Watershed File,.wsd,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,1,Hydrologie
 Gridded Bathymetry Matrix,.grd,04. Jeu de données,Fichier original,Surveillance,Moderate,---,86,Géosciences de l'environnement
@@ -329,8 +330,6 @@ MDL Structured Data File,.sdf,04. Jeu de données,Fichier original,Complet,Moder
 Chimie biomoléculaire et thérapeutique (médicinale)"
 METEK MRR Raw Spectra File,.raw,04. Jeu de données,Fichier original,Surveillance,Moderate,---,151,Sciences de l'atmosphère
 Microstructural Diffusion MRI Isotropic Sequence File,.isiso,04. Jeu de données,Fichier original,Surveillance,Moderate,---,221,"Neurosciences, aspects médicaux et physiologiques et de la santé"
-MITgcm RBCS Configuration/Input File,.rbcs,04. Jeu de données,Fichier original,Complet,Moderate,---,8,"Processus de la cryosphère
-Océanographie"
 MITgcm Shelf Ice Package Binary Diagnostic Output,.data,04. Jeu de données,Fichier original,Surveillance,Risque élevé,Base de données,"102,263","Processus de la cryosphère
 Océanographie"
 MOE Molecular Database File,.mdb,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,1,"Intelligence artificielle (IA)
@@ -378,7 +377,7 @@ Nortek Vectrino Data Header File,.hdr,04. Jeu de données,Fichier original,Compl
 Nortek Vectrino Raw Data File,.vno,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,"1,232",Géosciences de l'environnement
 Nortek Vectrino Velocity File,.5m/1,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,1,Géosciences de l'environnement
 Numerical Simulation Results File,.res,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,9,Mathématiques appliquées
-NumPy Format,.npy,04. Jeu de données,Fichier original,Base,Moderate,---,"360,500","Sciences de l'atmosphère
+NumPy Format,.npy,04. Jeu de données,Fichier original,Base,Moderate,---,"360,744","Sciences de l'atmosphère
 Écologie (sauf les applications)
 Géosciences de l'environnement
 Neurosciences, aspects biologiques et chimiques
@@ -399,6 +398,9 @@ Pair Distribution Function Data,.gr,04. Jeu de données,Fichier original,Complet
 Parquet File,.parquet,04. Jeu de données,Fichier original,Complet,Risque faible,---,7,Autre génie mécanique
 PEG file (chromatography),.peg,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,67,Chimie analytique
 Plain Text Point Cloud File,.pts,04. Jeu de données,Fichier original,Complet,Risque élevé,---,6,Biologie cellulaire
+PLINK 1 binary biallelic genotype table,.bed,04. Jeu de données,À réviser,Surveillance,Risque faible,---,1,Génétique
+PLINK extended MAP file,.bid,04. Jeu de données,À réviser,Surveillance,Risque faible,---,1,Génétique
+PLINK sample information file,.fam,04. Jeu de données,À réviser,Surveillance,Risque faible,---,1,Génétique
 Point Cloud Data File Format,.pcd,04. Jeu de données,Fichier original,Complet,Risque faible,---,"24,912","Analytique des données et traitement du signal
 Autre génie industriel, des systèmes et des procédés"
 PPMstar Global Simulation History Output,.hstry,04. Jeu de données,Fichier original,Surveillance,Moderate,---,7,Sciences astronomiques et spatiales
@@ -508,11 +510,10 @@ SPSS Output File (spv),.spv,04. Jeu de données,Fichier original,Base,Risque él
 Standard Intan RHD Data File Format,.rhd,04. Jeu de données,Fichier original,Surveillance,Moderate,---,270,"Neurosciences, aspects biologiques et chimiques"
 SuperDARN Raw Auto-Correlation Function File,.rawacf,04. Jeu de données,Fichier original,Base,Risque élevé,---,"2,030,817",Sciences astronomiques et spatiales
 Surface Fit File (MATLAB),.sfit,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,1,Génie des matériaux
-Surfer Grid File,.grd,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,230,Géosciences de l'environnement
 T3Ster Thermal Structure Function File,.stf,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,164,Génie de la fabrication
 TDT Time Stamps,.tnt,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,253,"Neurosciences, aspects biologiques et chimiques"
 Teledyne RDI Raw ADCP Data File,.tsq,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,494,Géosciences de l'environnement
-Teledyne RDI WinRiver Measurement File,.mmt,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,3,Géosciences de l'environnement
+Teledyne RDI WinRiver Measurement File,.mmt,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,5,Géosciences de l'environnement
 Teledyne RDI WinRiver Navigation File,n.000,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,450,Géosciences de l'environnement
 Teledyne RDI WinRiver Water Data File,w.000,04. Jeu de données,Fichier original,Surveillance,Risque élevé,---,352,Géosciences de l'environnement
 Teledyne RDI WinRiver Workspace File,.wrw,04. Jeu de données,Fichier original,Base,Risque élevé,---,3,Géosciences de l'environnement

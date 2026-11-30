@@ -1,15 +1,15 @@
 # 08. Modèle 
-Dernière mise à jour : 2026-11-09
+Dernière mise à jour : 2026-11-30
 
 Les formats de fichiers de modèles, notamment en 3D ou en CAO, servent à stocker des informations complexes sur des objets tridimensionnels. Ces formats peuvent encoder la géométrie, l’apparence et les comportements de l’objet. 
 ## Formats 
-[08_modèle.csv](./2026-11-09_télécharger_csv/08_modèle.csv) (CSV 14.73 Ko) 
+[08_modèle.csv](./2026-11-30_télécharger_csv/08_modèle.csv) (CSV 14.76 Ko) 
 
 Original désigne le fichier original déposé dans le dépôt. 
 
 | Format                                                     | Extension     | Action de préservation proposée   | Niveau de préservation   | Niveau de risque   | Multi-catégorie   |   Nombre total de fichiers | Domaine de recherche                                                                                                                                                                    |
 |:-----------------------------------------------------------|:--------------|:----------------------------------|:-------------------------|:-------------------|:------------------|---------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Batched 3D Model                                           | .b3dm         | Fichier original                  | Surveillance             | Risque faible      | ---               |                        755 | Conception technique en ingénierie                                                                                                                                                      |
+| Batched 3D Model Format                                    | .b3dm         | Fichier original                  | Surveillance             | Risque faible      | SIG/Géospatial    |                        755 | Conception technique en ingénierie                                                                                                                                                      |
 | Binvox                                                     | .binvox       | Fichier original                  | Base                     | Moderate           | ---               |                    340,338 | Arts visuels et arts médiatiques                                                                                                                                                        |
 | CloudCompare Entity File                                   | .bin          | Fichier original                  | Base                     | Moderate           | ---               |                          2 | Géosciences de l'environnement                                                                                                                                                          |
 | Fledermaus Scene Description File                          | .fwd          | Fichier original                  | Surveillance             | Risque élevé       | ---               |                        256 | Géosciences de l'environnement                                                                                                                                                          |

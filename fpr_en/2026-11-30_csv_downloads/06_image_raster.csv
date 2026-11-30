@@ -9,7 +9,7 @@ Oceanography (RDF10505)
 Plant biology (RDF10609)
 Zoology (RDF10610)"
 Aperio ScanScope Virtual Slide,.svs,06. Image (Raster),To be reviewed,Basic,High,---,10,Clinical sciences (RDF30202)
-BigTIFF,".tiff, .tif",06. Image (Raster),Original,Full,Low,GIS/Geospatial,33,"Ecological applications (RDF10604)
+BigTIFF,".tiff, .tif",06. Image (Raster),Original,Full,Low,GIS/Geospatial,54,"Ecological applications (RDF10604)
 Ecology (except applications) (RDF10603)
 Engineering design (RDF21201)
 Environmental engineering (RDF20801)
@@ -19,7 +19,7 @@ Hydrology (RDF10507)"
 Digimizer Image File,.dgz,06. Image (Raster),Original,Watch,High,---,19,Environmental geoscience (RDF10506)
 DjVu File Format,".djv, .djvu",06. Image (Raster),To be reviewed,Watch,Moderate,---,3,Environmental geoscience (RDF10506)
 ESRI Arc/Info Grid,.dir,06. Image (Raster),Original,Basic,High,---,1,Hydrology (RDF10507)
-Exchangeable Image File Format (Compressed),".jpeg, .jpg",06. Image (Raster),Transform to TIFF,Full,Low,---,"652,943","Animal physiology (RDF10608)
+Exchangeable Image File Format (Compressed),".jpeg, .jpg",06. Image (Raster),Transform to TIFF,Full,Low,---,"679,885","Animal physiology (RDF10608)
 Atmospheric sciences (RDF10501)
 Biological evolution (RDF10605)
 Cell biology (RDF10602)
@@ -39,7 +39,7 @@ Plant biology (RDF10609)"
 Flexible Image Transport System,.fits,06. Image (Raster),Transform to TIFF,Watch,Low,---,7,Physical chemistry (including structural) (RDF10406)
 FreeSurfer MGZ/MGH Volume Format,.mgz,06. Image (Raster),Original,Full,Moderate,---,"25,952",Artificial intelligence (AI) (RDF10201)
 Fujifilm RAW Image Format,.raf,06. Image (Raster),Transform to TIFF,Watch,Moderate,---,2,Environmental geoscience (RDF10506)
-Geographic Tagged Image File Format (GeoTIFF),".tif, .tiff, .cog",06. Image (Raster),Original,Full,Low,Image (Raster),"2,118,577","Atmospheric sciences (RDF10501)
+Geographic Tagged Image File Format (GeoTIFF),".tif, .tiff, .cog",06. Image (Raster),Original,Full,Low,Image (Raster),"2,118,588","Atmospheric sciences (RDF10501)
 Biosystems and agricultural engineering (RDF20204)
 Ecological applications (RDF10604)
 Ecology (except applications) (RDF10603)
@@ -100,7 +100,7 @@ Nikon Digital SLR Camera Raw Image File,.nef,06. Image (Raster),Transform to TIF
 Medical and biomedical engineering (RDF20701)"
 Olympus File Format Raw,.oir,06. Image (Raster),Original,Watch,High,---,263,"Neurosciences, medical and physiological and health aspects (RDF30104)"
 Olympus Virtual Slide Pixel Data File,.ets,06. Image (Raster),Original,Watch,Low,---,542,"Neurosciences, biological and chemical aspects (RDF10611)"
-Portable Network Graphics,.png,06. Image (Raster),Transform to TIFF,Full,Moderate,---,"4,452,212","Aerospace engineering (RDF20401)
+Portable Network Graphics,.png,06. Image (Raster),Transform to TIFF,Full,Moderate,---,"4,468,953","Aerospace engineering (RDF20401)
 Animal physiology (RDF10608)
 Artificial intelligence (AI) (RDF10201)
 Atmospheric sciences (RDF10501)

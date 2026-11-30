@@ -1,9 +1,9 @@
 # 10. Description de la page 
-Dernière mise à jour : 2026-11-09
+Dernière mise à jour : 2026-11-30
 
 Les fichiers de description de page décrivent l'apparence visuelle d'une page imprimée ou affichée, indépendamment du matériel ou des logiciels spécifiques. 
 ## Formats 
-[10_description_de_la_page.csv](./2026-11-09_télécharger_csv/10_description_de_la_page.csv) (CSV 9.34 Ko) 
+[10_description_de_la_page.csv](./2026-11-30_télécharger_csv/10_description_de_la_page.csv) (CSV 9.34 Ko) 
 
 Original désigne le fichier original déposé dans le dépôt. 
 

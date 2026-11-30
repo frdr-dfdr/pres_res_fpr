@@ -1,9 +1,9 @@
 # 10. Page Description 
-Last updated: 2026-11-09 
+Last updated: 2026-11-30 
 
 Page description files describe the visual appearance of printed or displayed page, independent of specific hardware or software. 
 ## Formats 
-[10_page_description.csv](./2026-11-09_csv_downloads/10_page_description.csv) (CSV 9.52 KB) 
+[10_page_description.csv](./2026-11-30_csv_downloads/10_page_description.csv) (CSV 9.52 KB) 
 
 Original refers to the original file deposited in the repository. 
 

@@ -4,7 +4,8 @@ Géochimie
 Hydrologie
 Neurosciences, aspects médicaux et physiologiques et de la santé
 Océanographie"
-Bruker Operational & Hardware Log File,"--, .info, .xml",15. Texte (non structuré),Fichier original,Complet,Moderate,---,84,Biochimie
+Bruker NMR ADC (Analog-to-Digital Converter) Calibration File,.xml,15. Texte (non structuré),Fichier original,Complet,Moderate,---,14,Biochimie
+Bruker Operational & Hardware Log File,--,15. Texte (non structuré),Fichier original,Complet,Moderate,---,25,Biochimie
 CCSM Timing File,.xxxxxx-xxxxxx,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,"2,726",Sciences de l'atmosphère
 CE-QUAL-W2 Pre-processor Warning Log,.wrn,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,1,Sciences du milieu naturel
 CE-QUAL-W2 Warning Log,.wrn,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,1,Sciences du milieu naturel
@@ -18,7 +19,7 @@ CESM Case Run Script,.run,15. Texte (non structuré),Fichier original,Complet,Ri
 CESM Case Submission Utility,.submit,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,192,Sciences de l'atmosphère
 CESM Case XML Configuration Modification Script,--,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,192,Sciences de l'atmosphère
 CESM Component Library Compilation Script,.csm_share,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,192,Sciences de l'atmosphère
-CESM Component Log,.xxxxxx-xxxxxx,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,"11,709",Sciences de l'atmosphère
+CESM Component Log,.xxxxxx-xxxxxx,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,"11,439",Sciences de l'atmosphère
 CESM Component Plain Text Log File,.xxxxxx-xxxxxx,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,10,Sciences de l'atmosphère
 CESM Configuration Query Utility,--,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,192,Sciences de l'atmosphère
 CESM Core Compilation Orchestration Utility Script,--,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,192,Sciences de l'atmosphère
@@ -35,6 +36,16 @@ Diagnostics Output List,.diagnostics,15. Texte (non structuré),Fichier original
 Océanographie"
 Dump File,.save,15. Texte (non structuré),Fichier original,Surveillance,Risque élevé,---,3,Biologie cellulaire
 Echo Sounder Log,.echo_01,15. Texte (non structuré),Fichier original,Surveillance,Moderate,---,122,Géosciences de l'environnement
+ESRI Code Page File,.cpg,15. Texte (non structuré),Fichier original,Base,Moderate,---,"12,999","Biotechnologies de l'agriculture
+Sciences de l'atmosphère
+Processus de la cryosphère
+Écologie (sauf les applications)
+Géosciences de l'environnement
+Géomatique et observation des systèmes terrestres
+Génie géomatique
+Hydrologie
+Autres sciences de la Terre et sciences de l'environnement connexes
+Urbanisme et planification régionale"
 Failure Log File,.fail,15. Texte (non structuré),Fichier original,Complet,Moderate,---,89,"Intelligence artificielle (IA)
 Chimie biomoléculaire et thérapeutique (médicinale)"
 Feature Note Logs,--,15. Texte (non structuré),Fichier original,Complet,Moderate,---,3,"Neurosciences, aspects médicaux et physiologiques et de la santé"
@@ -43,7 +54,7 @@ Gitignore File,".ignore, .gitignore",15. Texte (non structuré),Fichier original
 Neurosciences, aspects médicaux et physiologiques et de la santé"
 Grid Processing Trail/Audit Log,.grdx,15. Texte (non structuré),Fichier original,Complet,Moderate,---,2,Géosciences de l'environnement
 Journal Files (Ferret),.jnl,15. Texte (non structuré),Fichier original,Complet,Moderate,---,2,Sciences de l'atmosphère
-Log File,.log,15. Texte (non structuré),Fichier original,Complet,Moderate,---,"45,318","Intelligence artificielle (IA)
+Log File,.log,15. Texte (non structuré),Fichier original,Complet,Moderate,---,"45,319","Intelligence artificielle (IA)
 Sciences de l'atmosphère
 Chimie biomoléculaire et thérapeutique (médicinale)
 Biologie cellulaire
@@ -64,7 +75,7 @@ Océanographie"
 OMEGA Report File,.rpt,15. Texte (non structuré),Fichier original,Surveillance,Moderate,---,89,"Intelligence artificielle (IA)
 Chimie biomoléculaire et thérapeutique (médicinale)"
 PCO Camware Recorder Comment File,.rec,15. Texte (non structuré),Fichier original,Base,Risque élevé,---,110,Santé publique et santé des populations
-Plain Text File,.txt,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,"1,078,254","Génie aérospatial
+Plain Text File,.txt,15. Texte (non structuré),Fichier original,Complet,Risque faible,---,"1,079,785","Génie aérospatial
 Biotechnologies de l'agriculture
 Gestion de l'exploitation agricole et des terres
 Chimie analytique

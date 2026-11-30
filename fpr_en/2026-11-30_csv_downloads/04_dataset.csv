@@ -52,8 +52,9 @@ Binary Alignment Map,.bam,04. Dataset,Original,Basic,Moderate,---,48,Genetics (R
 BioSemi Data Format,.bdf,04. Dataset,Original,Basic,Moderate,---,81,Cognitive sciences (RDF50102)
 BrainVision Binary Data File,.eeg,04. Dataset,Original,Basic,Moderate,---,97,"Neurosciences, biological and chemical aspects (RDF10611)"
 Browser Extensible Data Format,.bed,04. Dataset,Original,Full,Moderate,---,75,Genetics (RDF10606)
-Bruker ParaVision Scan Program Workflow File,.scanprogram,04. Dataset,Original,Full,Moderate,---,7,"Neurosciences, medical and physiological and health aspects (RDF30104)"
-Bruker Raw Time-Domain Data File,--,04. Dataset,Original,Watch,High,---,14,Biochemistry (RDF10601)
+Bruker NMR Serial Raw Time-Domain Data File ,--,04. Dataset,Original,Watch,High,---,4,Biochemistry (RDF10601)
+Bruker ParaVision MRI Dataset ,.PvDataset,04. Dataset,Original,Watch,High,---,3,"Neurosciences, medical and physiological and health aspects (RDF30104)"
+Bruker Raw 1D Free Induction Decay File,--,04. Dataset,Original,Watch,High,---,10,Biochemistry (RDF10601)
 C3D File Format,.c3d,04. Dataset,Original,Watch,Moderate,---,"26,112","Medical and biomedical engineering (RDF20701)
 Other health sciences (RDF30399)"
 Canadian Precipitation Analysis (CaPA) Observation File,.obs,04. Dataset,Original,Watch,Low,---,"5,794",Atmospheric sciences (RDF10501)
@@ -68,7 +69,7 @@ Coding Sequence File,.cds,04. Dataset,Original,Full,High,---,"3,569",Biological 
 Cold Regions Hydrological Modelling (CRHM) ASCII File,.asc,04. Dataset,Original,Full,Low,---,178,Hydrology (RDF10507)
 Cold Regions Hydrological Modelling (CRHM) Observation File,.obs,04. Dataset,Original,Full,Low,---,484,"Atmospheric sciences (RDF10501)
 Hydrology (RDF10507)"
-Comma Separated Values,.csv,04. Dataset,Original,Full,Moderate,Text (Structured),"5,408,148","Aerospace engineering (RDF20401)
+Comma Separated Values,.csv,04. Dataset,Original,Full,Moderate,Text (Structured),"5,411,158","Aerospace engineering (RDF20401)
 Agricultural biotechnology (RDF40401)
 Agriculture, land and farm management (RDF40101)
 Analytical chemistry (RDF10401)
@@ -208,7 +209,6 @@ EEGLAB STUDY Design Metadata File,.study,04. Dataset,Original,Basic,Moderate,---
 Neurosciences, medical and physiological and health aspects (RDF30104)"
 Electron Event Representation File,.eer,04. Dataset,Retain with acquisition metadata and software documentation,Watch,High,---,"51,827",Cell biology (RDF10602)
 ENVI Binary Raster Data Cube File,.dat,04. Dataset,Retain with its corresponding header file and geospatial metadata,Full,Moderate,---,82,Geomatics and earth systems observations (RDF10509)
-ESRI Arc/Info Binary Grid,.adf,04. Dataset,Original,Basic,High,GIS/Geospatial,66,Hydrology (RDF10507)
 ESRI ArcGIS Overview File,.ovr,04. Dataset,Original,Basic,High,---,164,"Ecological applications (RDF10604)
 Ecology (except applications) (RDF10603)
 Engineering design (RDF21201)
@@ -232,7 +232,7 @@ FASTA,".fasta, .fas, .fa, .fna",04. Dataset,Original,Full,Low,Database,545,"Anim
 Artificial intelligence (AI) (RDF10201)
 Biological evolution (RDF10605)
 Microbiology (RDF10607)"
-FASTQ,".fastq, .fq",04. Dataset,Original,Full,Low,Database,"7,505","Agricultural biotechnology (RDF40401)
+FASTQ,".fastq, .fq",04. Dataset,Original,Full,Low,Database,"9,387","Agricultural biotechnology (RDF40401)
 Biological evolution (RDF10605)
 Ecology (except applications) (RDF10603)
 Environmental biotechnology (RDF20901)
@@ -266,6 +266,7 @@ FreeSurfer Surface/Cortical Statistics,.stats,04. Dataset,Original,Basic,Moderat
 FreeSurfer White Surface Jacobian File,.jacobian_white,04. Dataset,Original,Basic,Moderate,---,"1,622",Artificial intelligence (AI) (RDF10201)
 FVCOM Output File,.oxxxxxxxxxxx,04. Dataset,Original,Watch,Low,---,18,Oceanography (RDF10505)
 Gaussian Curvature File,.K,04. Dataset,Original,Watch,Moderate,---,"3,244",Artificial intelligence (AI) (RDF10201)
+Golden Software Surfer Grid File,.grd,04. Dataset,Original,Watch,High,---,230,Environmental geoscience (RDF10506)
 Green Kenue Raster-to-Cell Format,.r2c,04. Dataset,Original,Full,High,---,17,Hydrology (RDF10507)
 Green Kenue Watershed File,.wsd,04. Dataset,Original,Watch,High,---,1,Hydrology (RDF10507)
 Gridded Bathymetry Matrix,.grd,04. Dataset,Original,Watch,Moderate,---,86,Environmental geoscience (RDF10506)
@@ -329,8 +330,6 @@ MDL Structured Data File,.sdf,04. Dataset,Original,Full,Moderate,---,3,"Artifici
 Biomolecular and medicinal chemistry (RDF10405)"
 METEK MRR Raw Spectra File,.raw,04. Dataset,Original,Watch,Moderate,---,151,Atmospheric sciences (RDF10501)
 Microstructural Diffusion MRI Isotropic Sequence File,.isiso,04. Dataset,Original,Watch,Moderate,---,221,"Neurosciences, medical and physiological and health aspects (RDF30104)"
-MITgcm RBCS Configuration/Input File,.rbcs,04. Dataset,Original,Full,Moderate,---,8,"Cryosphere processes (RDF10508)
-Oceanography (RDF10505)"
 MITgcm Shelf Ice Package Binary Diagnostic Output,.data,04. Dataset,Original,Watch,High,Database,"102,263","Cryosphere processes (RDF10508)
 Oceanography (RDF10505)"
 MOE Molecular Database File,.mdb,04. Dataset,Original,Watch,High,---,1,"Artificial intelligence (AI) (RDF10201)
@@ -378,7 +377,7 @@ Nortek Vectrino Data Header File,.hdr,04. Dataset,Original,Full,High,---,"1,307"
 Nortek Vectrino Raw Data File,.vno,04. Dataset,Original,Watch,High,---,"1,232",Environmental geoscience (RDF10506)
 Nortek Vectrino Velocity File,.5m/1,04. Dataset,Original,Watch,High,---,1,Environmental geoscience (RDF10506)
 Numerical Simulation Results File,.res,04. Dataset,Original,Watch,High,---,9,Applied mathematics (RDF10102)
-NumPy Format,.npy,04. Dataset,Original,Basic,Moderate,---,"360,500","Atmospheric sciences (RDF10501)
+NumPy Format,.npy,04. Dataset,Original,Basic,Moderate,---,"360,744","Atmospheric sciences (RDF10501)
 Ecology (except applications) (RDF10603)
 Environmental geoscience (RDF10506)
 Neurosciences, biological and chemical aspects (RDF10611)
@@ -399,6 +398,9 @@ Pair Distribution Function Data,.gr,04. Dataset,Original,Full,Moderate,---,40,Ge
 Parquet File,.parquet,04. Dataset,Original,Full,Low,---,7,Other mechanical engineering (RDF20499)
 PEG file (chromatography),.peg,04. Dataset,Original,Watch,High,---,67,Analytical chemistry (RDF10401)
 Plain Text Point Cloud File,.pts,04. Dataset,Original,Full,High,---,6,Cell biology (RDF10602)
+PLINK 1 binary biallelic genotype table,.bed,04. Dataset,To be reviewed,Watch,Low,---,1,Genetics (RDF10606)
+PLINK extended MAP file,.bid,04. Dataset,To be reviewed,Watch,Low,---,1,Genetics (RDF10606)
+PLINK sample information file,.fam,04. Dataset,To be reviewed,Watch,Low,---,1,Genetics (RDF10606)
 Point Cloud Data File Format,.pcd,04. Dataset,Original,Full,Low,---,"24,912","Data analytics and signal processing (RDF20303)
 Other industrial, systems and processes engineering (RDF20299)"
 PPMstar Global Simulation History Output,.hstry,04. Dataset,Original,Watch,Moderate,---,7,Astronomical and space sciences (RDF10301)
@@ -508,11 +510,10 @@ SPSS Output File (spv),.spv,04. Dataset,Original,Basic,High,---,1,Cognitive scie
 Standard Intan RHD Data File Format,.rhd,04. Dataset,Original,Watch,Moderate,---,270,"Neurosciences, biological and chemical aspects (RDF10611)"
 SuperDARN Raw Auto-Correlation Function File,.rawacf,04. Dataset,Original,Basic,High,---,"2,030,817",Astronomical and space sciences (RDF10301)
 Surface Fit File (MATLAB),.sfit,04. Dataset,Original,Watch,High,---,1,Materials engineering (RDF20601)
-Surfer Grid File,.grd,04. Dataset,Original,Watch,High,---,230,Environmental geoscience (RDF10506)
 T3Ster Thermal Structure Function File,.stf,04. Dataset,Original,Watch,High,---,164,Manufacturing engineering (RDF20403)
 TDT Time Stamps,.tnt,04. Dataset,Original,Watch,High,---,253,"Neurosciences, biological and chemical aspects (RDF10611)"
 Teledyne RDI Raw ADCP Data File,.tsq,04. Dataset,Original,Watch,High,---,494,Environmental geoscience (RDF10506)
-Teledyne RDI WinRiver Measurement File,.mmt,04. Dataset,Original,Watch,High,---,3,Environmental geoscience (RDF10506)
+Teledyne RDI WinRiver Measurement File,.mmt,04. Dataset,Original,Watch,High,---,5,Environmental geoscience (RDF10506)
 Teledyne RDI WinRiver Navigation File,n.000,04. Dataset,Original,Watch,High,---,450,Environmental geoscience (RDF10506)
 Teledyne RDI WinRiver Water Data File,w.000,04. Dataset,Original,Watch,High,---,352,Environmental geoscience (RDF10506)
 Teledyne RDI WinRiver Workspace File,.wrw,04. Dataset,Original,Basic,High,---,3,Environmental geoscience (RDF10506)
