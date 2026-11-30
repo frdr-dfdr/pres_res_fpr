@@ -1,9 +1,9 @@
 # 17. Traitement de texte 
-Dernière mise à jour : 2026-11-09
+Dernière mise à jour : 2026-11-30
 
 Les formats de traitement de texte sont le résultat de l'utilisation de logiciels tels que Microsoft Word. Ces formats stockent du texte avec différents niveaux de mise en forme et de structure. Les formats de traitement de texte définissent la manière dont le contenu (texte, polices, images, mise en page) est enregistré et partagé. 
 ## Formats 
-[17_traitement_de_texte.csv](./2026-11-09_télécharger_csv/17_traitement_de_texte.csv) (CSV 3.71 Ko) 
+[17_traitement_de_texte.csv](./2026-11-30_télécharger_csv/17_traitement_de_texte.csv) (CSV 3.71 Ko) 
 
 Original désigne le fichier original déposé dans le dépôt. 
 

@@ -4,7 +4,8 @@ Geochemistry (RDF10502)
 Hydrology (RDF10507)
 Neurosciences, medical and physiological and health aspects (RDF30104)
 Oceanography (RDF10505)"
-Bruker Operational & Hardware Log File,"--, .info, .xml",15. Text (Unstructured),Original,Full,Moderate,---,84,Biochemistry (RDF10601)
+Bruker NMR ADC (Analog-to-Digital Converter) Calibration File,.xml,15. Text (Unstructured),Original,Full,Moderate,---,14,Biochemistry (RDF10601)
+Bruker Operational & Hardware Log File,--,15. Text (Unstructured),Original,Full,Moderate,---,25,Biochemistry (RDF10601)
 CCSM Timing File,.xxxxxx-xxxxxx,15. Text (Unstructured),Original,Full,Low,---,"2,726",Atmospheric sciences (RDF10501)
 CE-QUAL-W2 Pre-processor Warning Log,.wrn,15. Text (Unstructured),Original,Full,Low,---,1,Natural environment sciences (RDF10510)
 CE-QUAL-W2 Warning Log,.wrn,15. Text (Unstructured),Original,Full,Low,---,1,Natural environment sciences (RDF10510)
@@ -18,7 +19,7 @@ CESM Case Run Script,.run,15. Text (Unstructured),Original,Full,Low,---,194,Atmo
 CESM Case Submission Utility,.submit,15. Text (Unstructured),Original,Full,Low,---,192,Atmospheric sciences (RDF10501)
 CESM Case XML Configuration Modification Script,--,15. Text (Unstructured),Original,Full,Low,---,192,Atmospheric sciences (RDF10501)
 CESM Component Library Compilation Script,.csm_share,15. Text (Unstructured),Original,Full,Low,---,192,Atmospheric sciences (RDF10501)
-CESM Component Log,.xxxxxx-xxxxxx,15. Text (Unstructured),Original,Full,Low,---,"11,709",Atmospheric sciences (RDF10501)
+CESM Component Log,.xxxxxx-xxxxxx,15. Text (Unstructured),Original,Full,Low,---,"11,439",Atmospheric sciences (RDF10501)
 CESM Component Plain Text Log File,.xxxxxx-xxxxxx,15. Text (Unstructured),Original,Full,Low,---,10,Atmospheric sciences (RDF10501)
 CESM Configuration Query Utility,--,15. Text (Unstructured),Original,Full,Low,---,192,Atmospheric sciences (RDF10501)
 CESM Core Compilation Orchestration Utility Script,--,15. Text (Unstructured),Original,Full,Low,---,192,Atmospheric sciences (RDF10501)
@@ -35,6 +36,16 @@ Diagnostics Output List,.diagnostics,15. Text (Unstructured),Original,Full,Moder
 Oceanography (RDF10505)"
 Dump File,.save,15. Text (Unstructured),Original,Watch,High,---,3,Cell biology (RDF10602)
 Echo Sounder Log,.echo_01,15. Text (Unstructured),Original,Watch,Moderate,---,122,Environmental geoscience (RDF10506)
+ESRI Code Page File,.cpg,15. Text (Unstructured),Original,Basic,Moderate,---,"12,999","Agricultural biotechnology (RDF40401)
+Atmospheric sciences (RDF10501)
+Cryosphere processes (RDF10508)
+Ecology (except applications) (RDF10603)
+Environmental geoscience (RDF10506)
+Geomatics and earth systems observations (RDF10509)
+Geomatics engineering (RDF20802)
+Hydrology (RDF10507)
+Other earth and related environmental sciences (RDF10599)
+Urban and regional planning (RDF50702)"
 Failure Log File,.fail,15. Text (Unstructured),Original,Full,Moderate,---,89,"Artificial intelligence (AI) (RDF10201)
 Biomolecular and medicinal chemistry (RDF10405)"
 Feature Note Logs,--,15. Text (Unstructured),Original,Full,Moderate,---,3,"Neurosciences, medical and physiological and health aspects (RDF30104)"
@@ -43,7 +54,7 @@ Gitignore File,".ignore, .gitignore",15. Text (Unstructured),Original,Full,Low,-
 Neurosciences, medical and physiological and health aspects (RDF30104)"
 Grid Processing Trail/Audit Log,.grdx,15. Text (Unstructured),Original,Full,Moderate,---,2,Environmental geoscience (RDF10506)
 Journal Files (Ferret),.jnl,15. Text (Unstructured),Original,Full,Moderate,---,2,Atmospheric sciences (RDF10501)
-Log File,.log,15. Text (Unstructured),Original,Full,Moderate,---,"45,318","Artificial intelligence (AI) (RDF10201)
+Log File,.log,15. Text (Unstructured),Original,Full,Moderate,---,"45,319","Artificial intelligence (AI) (RDF10201)
 Atmospheric sciences (RDF10501)
 Biomolecular and medicinal chemistry (RDF10405)
 Cell biology (RDF10602)
@@ -64,7 +75,7 @@ Oceanography (RDF10505)"
 OMEGA Report File,.rpt,15. Text (Unstructured),Original,Watch,Moderate,---,89,"Artificial intelligence (AI) (RDF10201)
 Biomolecular and medicinal chemistry (RDF10405)"
 PCO Camware Recorder Comment File,.rec,15. Text (Unstructured),Original,Basic,High,---,110,Public and population health (RDF30302)
-Plain Text File,.txt,15. Text (Unstructured),Original,Full,Low,---,"1,078,254","Aerospace engineering (RDF20401)
+Plain Text File,.txt,15. Text (Unstructured),Original,Full,Low,---,"1,079,785","Aerospace engineering (RDF20401)
 Agricultural biotechnology (RDF40401)
 Agriculture, land and farm management (RDF40101)
 Analytical chemistry (RDF10401)

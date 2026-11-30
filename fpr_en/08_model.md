@@ -1,15 +1,15 @@
 # 08. Model 
-Last updated: 2026-11-09 
+Last updated: 2026-11-30 
 
 Model file formats, 3D or CAD for example, are file formats that store complex information about the three-dimensional objects. The file formats can encode the geometry, appearance and behaviours of the object. 
 ## Formats 
-[08_model.csv](./2026-11-09_csv_downloads/08_model.csv) (CSV 13.82 KB) 
+[08_model.csv](./2026-11-30_csv_downloads/08_model.csv) (CSV 13.83 KB) 
 
 Original refers to the original file deposited in the repository. 
 
 | Format                                                     | Extension     | Proposed Preservation Action   | Preservation Level   | Risk Level   | Cross Listed   |   Total Files | Field of Research                                                                                                                                                                                     |
 |:-----------------------------------------------------------|:--------------|:-------------------------------|:---------------------|:-------------|:---------------|--------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Batched 3D Model                                           | .b3dm         | Original                       | Watch                | Low          | ---            |           755 | Engineering design (RDF21201)                                                                                                                                                                         |
+| Batched 3D Model Format                                    | .b3dm         | Original                       | Watch                | Low          | GIS/Geospatial |           755 | Engineering design (RDF21201)                                                                                                                                                                         |
 | Binvox                                                     | .binvox       | Original                       | Basic                | Moderate     | ---            |       340,338 | Visual arts and media arts (RDF60407)                                                                                                                                                                 |
 | CloudCompare Entity File                                   | .bin          | Original                       | Basic                | Moderate     | ---            |             2 | Environmental geoscience (RDF10506)                                                                                                                                                                   |
 | Fledermaus Scene Description File                          | .fwd          | Original                       | Watch                | High         | ---            |           256 | Environmental geoscience (RDF10506)                                                                                                                                                                   |

@@ -1,9 +1,9 @@
 # 07. Image - vectorielle 
-Dernière mise à jour : 2026-11-09
+Dernière mise à jour : 2026-11-30
 
 Les images vectorielles comprennent les représentations visuelles bidimensionnelles d'objets, de dessins, etc. Cela peut inclure les photographies, affiches, graphiques,  diagrammes et illustrations. LLes images vectorielles sont créées à partir de formes géométriques, de lignes, de courbes et de points définis mathématiquement. 
 ## Formats 
-[07_image_vectorielle.csv](./2026-11-09_télécharger_csv/07_image_vectorielle.csv) (CSV 2.33 Ko) 
+[07_image_vectorielle.csv](./2026-11-30_télécharger_csv/07_image_vectorielle.csv) (CSV 2.33 Ko) 
 
 Original désigne le fichier original déposé dans le dépôt. 
 

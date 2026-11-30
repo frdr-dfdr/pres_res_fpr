@@ -1,5 +1,5 @@
 Format,Extension,Catégorie,Action de préservation proposée,Niveau de préservation,Niveau de risque,Multi-catégorie,Nombre total de fichiers,Domaine de recherche
-Batched 3D Model,.b3dm,08. Modèle,Fichier original,Surveillance,Risque faible,---,755,Conception technique en ingénierie
+Batched 3D Model Format,.b3dm,08. Modèle,Fichier original,Surveillance,Risque faible,SIG/Géospatial,755,Conception technique en ingénierie
 Binvox,.binvox,08. Modèle,Fichier original,Base,Moderate,---,"340,338",Arts visuels et arts médiatiques
 CloudCompare Entity File,.bin,08. Modèle,Fichier original,Base,Moderate,---,2,Géosciences de l'environnement
 Fledermaus Scene Description File,.fwd,08. Modèle,Fichier original,Surveillance,Risque élevé,---,256,Géosciences de l'environnement

@@ -1,5 +1,5 @@
 Format,Extension,Catégorie,Action de préservation proposée,Niveau de préservation,Niveau de risque,Multi-catégorie,Nombre total de fichiers,Domaine de recherche
-dBASE Database,.dbf,03. Base de données,Transformer en CSV,Complet,Moderate,---,"13,039","Biotechnologies de l'agriculture
+dBASE Database,.dbf,03. Base de données,Transformer en CSV,Complet,Moderate,---,"13,050","Biotechnologies de l'agriculture
 Sciences de l'atmosphère
 Processus de la cryosphère
 Écologie (sauf les applications)
@@ -10,9 +10,10 @@ Hydrologie
 Océanographie
 Autres sciences de la Terre et sciences de l'environnement connexes
 Urbanisme et planification régionale"
+Mash MiniHash Sketch Database,.msh,03. Base de données,,Surveillance,Risque faible,---,1,Microbiologie
 Microsoft Access Database File,.accdb,03. Base de données,"Conserver l'original ; exporter les tables et les autres éléments de la base de données vers des formats ouverts, le cas échéant",Surveillance,Risque élevé,---,1,Géosciences de l'environnement
 Qinsy Database File,.db,03. Base de données,Fichier original,Base,Risque élevé,---,"1,994",Géosciences de l'environnement
-SQLite Database File Format,".sqlite, .db, .rsk",03. Base de données,Fichier original,Surveillance,Moderate,---,299,"Biologie de l'évolution
+SQLite Database File Format,".sqlite, .db",03. Base de données,Fichier original,Surveillance,Moderate,---,299,"Biologie de l'évolution
 Génie informatique
 Analytique des données et traitement du signal
 Géosciences de l'environnement

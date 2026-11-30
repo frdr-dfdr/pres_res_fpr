@@ -1,4 +1,39 @@
 # Changelog
+## [1.2.1] - 2026-11-30
+### Added
+
+- JSON Lines Text Format
+- Mash MiniHash Sketch Database
+- PLINK 1 binary biallelic genotype table
+- PLINK extended MAP file
+- PLINK sample information file
+
+### Changed/Updated
+Provides more granularity in the file identification process
+
+- Bruker Gradient Shape, Calibration & Experiment Auxiliary File
+- Bruker NMR Acquisition Parameter File
+- Bruker NMR ADC (Analog-to-Digital Converter) Calibration File
+- Bruker NMR Baseline Correction Coefficients File
+- Bruker NMR Composite Pulse Decoupling Program
+- Bruker NMR Data Format File
+- Bruker NMR JCAMP-DX Processing Parameter File
+- Bruker NMR Parameter File
+- Bruker NMR Processing Status File
+- Bruker NMR Pulse Program Source Script
+- Bruker NMR Serial Raw Time-Domain Data File 
+- Bruker Operational & Hardware Log File
+- Bruker ParaVision MRI Dataset 
+- Bruker ParaVision MRI Protocol Package
+- Bruker ParaVision MRI Scan Protocol File
+- Bruker ParaVision MRI Subject File
+- Bruker Raw 1D Free Induction Decay File
+- Bruker Shaped Pulse File
+- Bruker Topspin Acquisition-Specific Parameter Editor
+- Bruker TopSpin NMR Acquisition Info File
+- Bruker TopSpin Processed Spectrum Metadata Sidecar File
+- Bruker TopSpin Spectrometer Hardware & Acquisition Parameter File
+  
 ## [1.2] - 2026-11-09
 ### Added
 - Added cross listing and field of research columns

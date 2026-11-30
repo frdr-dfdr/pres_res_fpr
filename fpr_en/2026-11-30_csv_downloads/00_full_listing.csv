@@ -212,7 +212,7 @@ Hydrology (RDF10507)
 Neurosciences, biological and chemical aspects (RDF10611)
 Neurosciences, medical and physiological and health aspects (RDF30104)
 Psychology, social and behavioural aspects (RDF50101)"
-Batched 3D Model,.b3dm,08. Model,Original,Watch,Low,---,Engineering design (RDF21201)
+Batched 3D Model Format,.b3dm,08. Model,Original,Watch,Low,GIS/Geospatial,Engineering design (RDF21201)
 Beagle Genotype Likelihood File,.beagle,04. Dataset,To be reviewed,Basic,High,---,Genetics (RDF10606)
 BibTeX Database File,.bib,14. Text (Structured),Original,Full,Low,---,Hydrology (RDF10507)
 BigTIFF,".tiff, .tif",06. Image (Raster),Original,Full,Low,GIS/Geospatial,"Ecological applications (RDF10604)
@@ -240,14 +240,28 @@ BrainVision Data Exchange Header File,.vhdr,14. Text (Structured),Original,Full,
 BrainVision Data Exchange Marker File,.vmkr,14. Text (Structured),Original,Full,Moderate,---,"Neurosciences, biological and chemical aspects (RDF10611)"
 Brewer Colormap file,.bmaps,14. Text (Structured),Original,Full,High,---,Hydrology (RDF10507)
 Browser Extensible Data Format,.bed,04. Dataset,Original,Full,Moderate,---,Genetics (RDF10606)
-Bruker NMR Parameter File,"--, .temp, .par",14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
-Bruker Operational & Hardware Log File,"--, .info, .xml",15. Text (Unstructured),Original,Full,Moderate,---,Biochemistry (RDF10601)
-Bruker ParaVision Scan Program Workflow File,.scanprogram,04. Dataset,Original,Full,Moderate,---,"Neurosciences, medical and physiological and health aspects (RDF30104)"
-Bruker ParaVision Scan Protocol Configuration File,.PvProtocols,14. Text (Structured),Original,Full,High,---,"Neurosciences, medical and physiological and health aspects (RDF30104)"
-Bruker ParaVision Subject Metadata File,.subject,14. Text (Structured),Original,Full,High,---,"Neurosciences, medical and physiological and health aspects (RDF30104)"
-Bruker Pulse Sequence & Waveform File,--,14. Text (Structured),Original,Watch,High,---,Biochemistry (RDF10601)
-Bruker Raw Time-Domain Data File,--,04. Dataset,Original,Watch,High,---,Biochemistry (RDF10601)
+"Bruker Gradient Shape, Calibration & Experiment Auxiliary File",--,14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
+Bruker NMR Acquisition Parameter File,--,14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
+Bruker NMR ADC (Analog-to-Digital Converter) Calibration File,.xml,15. Text (Unstructured),Original,Full,Moderate,---,Biochemistry (RDF10601)
+Bruker NMR Baseline Correction Coefficients File,--,14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
+Bruker NMR Composite Pulse Decoupling Program,--,14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
+Bruker NMR Data Format File,.temp,14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
+Bruker NMR JCAMP-DX Processing Parameter File,--,14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
+Bruker NMR Parameter File,.par,14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
+Bruker NMR Processing Status File,--,14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
+Bruker NMR Pulse Program Source Script,--,14. Text (Structured),Original,Watch,High,---,Biochemistry (RDF10601)
+Bruker NMR Serial Raw Time-Domain Data File ,--,04. Dataset,Original,Watch,High,---,Biochemistry (RDF10601)
+Bruker Operational & Hardware Log File,--,15. Text (Unstructured),Original,Full,Moderate,---,Biochemistry (RDF10601)
+Bruker ParaVision MRI Dataset ,.PvDataset,04. Dataset,Original,Watch,High,---,"Neurosciences, medical and physiological and health aspects (RDF30104)"
+Bruker ParaVision MRI Protocol Package,.PvProtocols,14. Text (Structured),Original,Full,High,---,"Neurosciences, medical and physiological and health aspects (RDF30104)"
+Bruker ParaVision MRI Scan Protocol File,.scanprogram,14. Text (Structured),Original,Full,Moderate,---,"Neurosciences, medical and physiological and health aspects (RDF30104)"
+Bruker ParaVision MRI Subject File,.subject,14. Text (Structured),Original,Full,High,---,"Neurosciences, medical and physiological and health aspects (RDF30104)"
+Bruker Raw 1D Free Induction Decay File,--,04. Dataset,Original,Watch,High,---,Biochemistry (RDF10601)
+Bruker Shaped Pulse File,--,14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
 Bruker Topspin Acquisition-Specific Parameter Editor,.ased,14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
+Bruker TopSpin NMR Acquisition Info File,.info,14. Text (Structured),Original,Full,Moderate,---,Biochemistry (RDF10601)
+Bruker TopSpin Processed Spectrum Metadata Sidecar File,--,14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
+Bruker TopSpin Spectrometer Hardware & Acquisition Parameter File,--,14. Text (Structured),Original,Full,High,---,Biochemistry (RDF10601)
 BZIP2 Compressed Archive,.bz2,01. Aggregate,Retain but extract content,Full,Moderate,---,"Astronomical and space sciences (RDF10301)
 Atmospheric sciences (RDF10501)"
 C Shell Script,.csh,14. Text (Structured),Original,Full,Low,---,Atmospheric sciences (RDF10501)
@@ -271,7 +285,7 @@ Canadian Avalanche Association Markup Language,.caaml,13. Text (Markup),Original
 Canadian Precipitation Analysis (CaPA) Observation File,.obs,04. Dataset,Original,Watch,Low,---,Atmospheric sciences (RDF10501)
 Cascading Style Sheet,.css,14. Text (Structured),Original,Full,Low,---,"Atmospheric sciences (RDF10501)
 Hydrology (RDF10507)"
-CCSM C Shell Script,.csh,14. Text (Structured),Original,Full,Low,---,Atmospheric sciences (RDF10501)
+CCSM C Shell Script,.build,14. Text (Structured),Original,Full,Low,---,
 CCSM Timing File,.xxxxxx-xxxxxx,15. Text (Unstructured),Original,Full,Low,---,Atmospheric sciences (RDF10501)
 CE-QUAL-W2 Bathymetry File,.npt,14. Text (Structured),Original,Full,Low,---,"Atmospheric sciences (RDF10501)
 Hydrology (RDF10507)"
@@ -553,7 +567,7 @@ Encrypted Python Script,.pye,14. Text (Structured),Original,Watch,High,---,Other
 ENVI Binary Raster Data Cube File,.dat,04. Dataset,Retain with its corresponding header file and geospatial metadata,Full,Moderate,---,Geomatics and earth systems observations (RDF10509)
 ENVI Raster Header File,.hdr,14. Text (Structured),Original,Full,Low,---,Geomatics and earth systems observations (RDF10509)
 Environment File,.env,14. Text (Structured),Original,Full,Moderate,---,Artificial intelligence (AI) (RDF10201)
-ESRI Arc/Info Binary Grid,.adf,04. Dataset,Original,Basic,High,GIS/Geospatial,Hydrology (RDF10507)
+ESRI Arc/Info Binary Grid,.adf,05. GIS/Geospatial,Original,Basic,High,Dataset,Hydrology (RDF10507)
 ESRI Arc/Info Grid,.dir,06. Image (Raster),Original,Basic,High,---,Hydrology (RDF10507)
 ESRI Arc/View ShapeFile,.shp,05. GIS/Geospatial,Original,Watch,High,Dataset,"Agricultural biotechnology (RDF40401)
 Atmospheric sciences (RDF10501)
@@ -594,7 +608,7 @@ ESRI Attribute Index File,.atx,05. GIS/Geospatial,Original,Basic,High,---,"Ecolo
 Environmental engineering (RDF20801)
 Hydrology (RDF10507)"
 ESRI Auxiliary Files,.xml,13. Text (Markup),Original,Watch,Low,---,Ecology (except applications) (RDF10603)
-ESRI Code Page File,.cpg,14. Text (Structured),Original,Basic,Moderate,---,"Agricultural biotechnology (RDF40401)
+ESRI Code Page File,.cpg,15. Text (Unstructured),Original,Basic,Moderate,---,"Agricultural biotechnology (RDF40401)
 Atmospheric sciences (RDF10501)
 Cryosphere processes (RDF10508)
 Ecology (except applications) (RDF10603)
@@ -615,6 +629,8 @@ Hydrology (RDF10507)"
 ESRI Geodatabase Table Lookup List,.gdbtablx,05. GIS/Geospatial,Original,Watch,High,---,"Ecology (except applications) (RDF10603)
 Environmental engineering (RDF20801)
 Hydrology (RDF10507)"
+ESRI Horizon Schema,.horizon,05. GIS/Geospatial,Original,Watch,High,---,"Ecology (except applications) (RDF10603)
+Environmental engineering (RDF20801)"
 ESRI Layer Package,.lpk,01. Aggregate,Retain but extract content,Watch,High,GIS/Geospatial,"Geology (RDF10503)
 Soil sciences (RDF10511)"
 ESRI Map Package,.mpk,01. Aggregate,Retain but extract content,Watch,High,GIS/Geospatial,Environmental geoscience (RDF10506)
@@ -727,8 +743,6 @@ FastText Binary Model,.bin,04. Dataset,Original,Watch,Moderate,---,Artificial in
 FastText Compressed (Quantized) Model,.ftz,04. Dataset,Original,Watch,Moderate,---,Artificial intelligence (AI) (RDF10201)
 FastText Labeled Text Format,.train,14. Text (Structured),Original,Full,Low,---,Artificial intelligence (AI) (RDF10201)
 Feature Note Logs,--,15. Text (Unstructured),Original,Full,Moderate,---,"Neurosciences, medical and physiological and health aspects (RDF30104)"
-File Geodatabase System Reference File,.horizon,05. GIS/Geospatial,Original,Watch,High,---,"Ecology (except applications) (RDF10603)
-Environmental engineering (RDF20801)"
 Final State Binary Restart File,.sav,04. Dataset,Original,Watch,High,---,Oceanography (RDF10505)
 FLAC3D Saved State File,.f3sav,04. Dataset,Original,Watch,High,---,Civil engineering (RDF20101)
 Fledermaus Midwater Import/Project File,.fmi,04. Dataset,Original,Basic,Moderate,---,Environmental geoscience (RDF10506)
@@ -816,6 +830,8 @@ GL Transmission Format (Binary),.glb,08. Model,Original,Watch,Low,---,Visual art
 GL Transmission Format (Text),".json, .gltf",14. Text (Structured),Original,Full,Low,---,Engineering design (RDF21201)
 Golden Software Blanking File,.bln,05. GIS/Geospatial,Original,Watch,Moderate,---,"Environmental geoscience (RDF10506)
 Natural environment sciences (RDF10510)"
+Golden Software Surfer File,.srf,05. GIS/Geospatial,Original,Watch,High,---,Environmental geoscience (RDF10506)
+Golden Software Surfer Grid File,.grd,04. Dataset,Original,Watch,High,---,Environmental geoscience (RDF10506)
 Google Chrome Download File,.crdownload,09. No category,Original,Basic,High,---,Animal physiology (RDF10608)
 GPS Exchange Format,.gpx,13. Text (Markup),Original,Full,Low,---,Zoology (RDF10610)
 Graph Exchange XML Format,.gexf,13. Text (Markup),Original,Full,Moderate,---,Library science and information studies (RDF10207)
@@ -963,6 +979,7 @@ Other natural sciences (RDF10799)
 Programming languages and software engineering (RDF10203)
 Urban and regional planning (RDF50702)
 Visual arts and media arts (RDF60407)"
+JSON Lines Text Format,.jsonl,14. Text (Structured),Original,Full,Low,---,Microbiology (RDF10607)
 Jupyter Python Notebook,.ipynb,14. Text (Structured),Original,Watch,Low,---,"Artificial intelligence (AI) (RDF10201)
 Atmospheric sciences (RDF10501)
 Biomolecular and medicinal chemistry (RDF10405)
@@ -1030,6 +1047,7 @@ Other computer and information sciences (RDF10299)
 Other mechanical engineering (RDF20499)
 Soil sciences (RDF10511)
 Systems control and automation (RDF20307)"
+Mash MiniHash Sketch Database,.msh,03. Database,Retain - export content using RefSeq on the command line.,Watch,Low,---,Microbiology (RDF10607)
 Mathematica Notebook,.mb,04. Dataset,Original,Watch,Moderate,---,Cell biology (RDF10602)
 MATLAB Autosave File,.asv,14. Text (Structured),Original,Basic,Moderate,---,Environmental geoscience (RDF10506)
 MATLAB Live Code File Format,.mlx,04. Dataset,Original,Watch,High,---,"Materials engineering (RDF20601)
@@ -1223,13 +1241,15 @@ MITgcm Main Parameters File,--,14. Text (Structured),Original,Full,Moderate,---,
 Oceanography (RDF10505)"
 MITgcm Multi-Dimensional Serial (MDS) Metadata File,.meta,14. Text (Structured),Original,Full,Moderate,---,"Cryosphere processes (RDF10508)
 Oceanography (RDF10505)"
-MITgcm OBCS Configuration/Input File,.obcs; .save,14. Text (Structured),Original,Full,Moderate,---,"Cryosphere processes (RDF10508)
+MITgcm OBCS Configuration/Input File,.obcs,14. Text (Structured),Original,Full,Moderate,---,"Cryosphere processes (RDF10508)
+Oceanography (RDF10505)"
+MITgcm OBCS Runtime Paramater File,.save,14. Text (Structured),Original,Full,Moderate,---,"Cryosphere processes (RDF10508)
 Oceanography (RDF10505)"
 MITgcm Package Information File,.pkg,14. Text (Structured),Original,Full,Moderate,---,"Cryosphere processes (RDF10508)
 Oceanography (RDF10505)"
 MITgcm PTRACERS Configuration/Input File,.ptracers,14. Text (Structured),Original,Full,Moderate,---,"Cryosphere processes (RDF10508)
 Oceanography (RDF10505)"
-MITgcm RBCS Configuration/Input File,.rbcs,04. Dataset,Original,Full,Moderate,---,"Cryosphere processes (RDF10508)
+MITgcm RBCS Configuration/Input File,.rbcs,14. Text (Structured),Original,Full,Moderate,---,"Cryosphere processes (RDF10508)
 Oceanography (RDF10505)"
 MITgcm Shelf Ice Package Binary Diagnostic Output,.data,04. Dataset,Original,Watch,High,Database,"Cryosphere processes (RDF10508)
 Oceanography (RDF10505)"
@@ -1473,6 +1493,9 @@ Veterinary sciences (RDF40301)
 Visual arts and media arts (RDF60407)
 Zoology (RDF10610)"
 Plain Text Point Cloud File,.pts,04. Dataset,Original,Full,High,---,Cell biology (RDF10602)
+PLINK 1 binary biallelic genotype table,.bed,04. Dataset,To be reviewed,Watch,Low,---,Genetics (RDF10606)
+PLINK extended MAP file,.bid,04. Dataset,To be reviewed,Watch,Low,---,Genetics (RDF10606)
+PLINK sample information file,.fam,04. Dataset,To be reviewed,Watch,Low,---,Genetics (RDF10606)
 Point Cloud Data File Format,.pcd,04. Dataset,Original,Full,Low,---,"Data analytics and signal processing (RDF20303)
 Other industrial, systems and processes engineering (RDF20299)"
 Polygon File Format,.ply,08. Model,Original,Watch,Low,---,"Artificial intelligence (AI) (RDF10201)
@@ -1775,7 +1798,7 @@ Neurosciences, medical and physiological and health aspects (RDF30104)
 Political sciences (RDF50601)
 Psychology, social and behavioural aspects (RDF50101)"
 SPSS Output File (spv),.spv,04. Dataset,Original,Basic,High,---,Cognitive sciences (RDF50102)
-SQLite Database File Format,".sqlite, .db, .rsk",03. Database,Original,Watch,Moderate,---,"Biological evolution (RDF10605)
+SQLite Database File Format,".sqlite, .db",03. Database,Original,Watch,Moderate,---,"Biological evolution (RDF10605)
 Computer engineering (RDF20301)
 Data analytics and signal processing (RDF20303)
 Environmental geoscience (RDF10506)
@@ -1800,8 +1823,6 @@ Bioinformatics (RDF10208)
 Theoretical computer science and computational mathematics (RDF10202)"
 SuperDARN Raw Auto-Correlation Function File,.rawacf,04. Dataset,Original,Basic,High,---,Astronomical and space sciences (RDF10301)
 Surface Fit File (MATLAB),.sfit,04. Dataset,Original,Watch,High,---,Materials engineering (RDF20601)
-Surfer Grid File,.grd,04. Dataset,Original,Watch,High,---,Environmental geoscience (RDF10506)
-Surfer SRF File,.srf,05. GIS/Geospatial,Original,Watch,High,---,Environmental geoscience (RDF10506)
 Sweave File,.rnw,13. Text (Markup),Original,Full,High,---,Bioinformatics (RDF10208)
 T3Ster Thermal Structure Function File,.stf,04. Dataset,Original,Watch,High,---,Manufacturing engineering (RDF20403)
 Tab-separated Values,".tsv, .tab",14. Text (Structured),Original,Full,Moderate,---,"Artificial intelligence (AI) (RDF10201)
