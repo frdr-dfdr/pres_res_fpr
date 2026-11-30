@@ -173,7 +173,7 @@ Digital Preservation Services / Services de préservation numérique <br>
 Email/courriel : preservation@frdr-dfdr.ca
 
 ---
-Last Updated: / Dernière mise à jour : 2026-11-09
+Last Updated: / Dernière mise à jour : 2026-11-30
 
 ---
 <p align="center">
